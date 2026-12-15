@@ -1,22 +1,22 @@
 {
-  "week_of": "December 8, 2026",
+  "week_of": "December 15, 2026",
   "data_period": "August 2026",
-  "executive_summary": "August 2026 presents a split personality in investor sentiment. Both institutional and individual investors bounced back to strong optimism about where stocks will be in a year, and their conviction that any market dip would quickly recover surged to survey highs. Yet at the same time, crash worries actually intensified — fewer respondents feel confident a crash won't happen. It's an unusual combination: investors seem to be saying, 'Yes, we think something bad could happen, but we also believe the market would shrug it off.'",
+  "executive_summary": "August 2026 presents a striking paradox: investors are increasingly optimistic about short-term recoveries and the one-year outlook, yet more worried about a crash than they were in July. Institutional investors in particular showed dramatic swings — their Buy-on-Dips confidence surged to a perfect 100%, even as their Crash Confidence fell sharply. It's a bit like checking the weather forecast, packing both sunscreen and an umbrella, and heading out anyway.",
   "key_findings": [
     {
       "index": "1-Year Outlook",
       "institutional_value": 85.71,
       "individual_value": 72.22,
-      "headline": "Optimism Rebounds After July Dip",
-      "interpretation": "Institutional confidence snapped back to 85.71% after dropping to 66.67% in July, while individual confidence returned to 72.22%. This may suggest July's wobble in professional sentiment was a temporary blip rather than a lasting shift in outlook.",
+      "headline": "Institutional Optimism Bounces Back",
+      "interpretation": "Institutional confidence rebounded to 85.71% after a dip to 66.67% in July, while individual confidence slipped back to 72.22% from 80.0%. This divergence may reflect different reactions to recent economic signals — or simply the natural variability of relatively small survey samples.",
       "direction": "up"
     },
     {
       "index": "Crash Confidence",
       "institutional_value": 30.0,
       "individual_value": 22.22,
-      "headline": "Crash Fears Keep Rising",
-      "interpretation": "Only 30% of institutional investors and 22% of individuals feel confident a crash won't happen — both readings down from July and near recent lows. This could reflect specific worries about geopolitical risks, policy uncertainty, or simply the unease that comes with elevated valuations.",
+      "headline": "Crash Worries Intensify Notably",
+      "interpretation": "Both groups became more worried about a near-term crash: institutional Crash Confidence fell to 30.0% from 50.0%, and individual confidence edged down to 22.22% from 27.27%. In plain terms, roughly 70% of institutional investors and nearly 78% of individuals now see a crash as at least plausible in the next six months.",
       "direction": "down"
     },
     {
@@ -24,18 +24,18 @@
       "institutional_value": 100.0,
       "individual_value": 87.5,
       "headline": "Record Faith in Quick Recoveries",
-      "interpretation": "Every single institutional respondent believes a 3% daily drop would fully recover within two days, and 87.5% of individuals agree. This extraordinary confidence in the market's resilience may stem from repeated experience of rapid bounce-backs in recent years — though past patterns are never a guarantee.",
+      "interpretation": "Buy-on-Dips confidence surged dramatically — every single institutional respondent believes a 3% daily drop would recover within two days, up from 45.45% in July. Individual confidence nearly doubled to 87.5%. This could reflect fresh memories of recent rapid rebounds, or a deeper faith in market liquidity and central bank backstops.",
       "direction": "up"
     },
     {
       "index": "Valuation Confidence",
       "institutional_value": 66.67,
       "individual_value": 40.0,
-      "headline": "Valuation Views Still Diverge",
-      "interpretation": "Two-thirds of institutional investors don't consider the market overvalued, up from 60% in July, while only 40% of individuals share that view. It's worth noting that some professionals subscribe to market efficiency — for them, the current price is by definition the right price, making the overvaluation question somewhat moot.",
+      "headline": "Valuation Views Diverge Sharply",
+      "interpretation": "Two-thirds of institutional investors now say the market is not overvalued, up from 60.0% in July. Individual investors remain skeptical, with only 40% sharing that view. Some institutional investors may hold that current prices are inherently correct — a view consistent with market-efficiency theory — which makes the overvaluation question less meaningful for that group.",
       "direction": "up"
     }
   ],
-  "detailed_analysis": "The standout feature of August's data is the stark contradiction between crash anxiety and dip-buying confidence. Investors are more worried about a crash than they were a month ago, yet simultaneously more certain that any sharp drop would be a brief blip. One reading of this: people may be distinguishing between a catastrophic, systemic meltdown (which they fear) and a routine bad day (which they expect the market to absorb easily). It's a bit like worrying about an earthquake while trusting that a stumble on the sidewalk won't cause lasting injury.\n\nInstitutional 1-Year Confidence bounced sharply back to 85.71% after a surprising drop to 66.67% in July. That July dip now looks like it may have been noise — perhaps driven by a temporary headline or a small shift in the survey sample — rather than a genuine reassessment of the outlook. Individual investors, for their part, have been relatively steady in the low-to-mid 70s across all three months.\n\nThe Buy-on-Dips reading of 100% among institutional investors is eye-catching. It literally means every professional surveyed expects a quick recovery from a sharp sell-off. This could reflect genuine conviction built on years of watching V-shaped recoveries, or it may simply be a quirk of a relatively small monthly sample. Either way, it signals an investor class that sees dips as opportunities, not warnings.\n\nValuation confidence ticked up among institutional investors to 66.67%, while individuals held steady at 40%. The gap is persistent and may reflect differences in analytical frameworks, risk tolerance, or simply information access. For investors who view markets as fundamentally efficient, the question of whether stocks are 'overvalued' may feel beside the point — the price already incorporates all available information. For others, the fact that 60% of wealthy individuals consider the market overpriced is a data point worth watching.",
+  "detailed_analysis": "The August data tells a story of competing instincts. Investors — especially on the institutional side — are broadly optimistic about where the market will be a year from now and supremely confident that any sudden drop would snap back quickly. At the same time, worry about a crash has actually deepened. It's an unusual combination: faith in recovery coexisting with heightened fear of the fall itself.\n\nThe Buy-on-Dips numbers are perhaps the most eye-catching. A reading of 100% among institutional investors is rare and worth flagging. One reading of this is that recent market behavior has trained investors to expect swift rebounds, making dips feel more like buying opportunities than warning signs. Another possibility is that confidence in monetary or fiscal policy backstops remains strong. Either way, it suggests professionals would likely step in quickly during a selloff — which, if widespread enough, could become self-fulfilling.\n\nCrash Confidence moving in the opposite direction adds nuance. Institutional investors went from a coin-flip level of comfort in July (50%) to notable unease in August (30%). This could reflect specific geopolitical developments, shifting economic data, or simply the kind of background anxiety that often accompanies elevated markets. Individual investors, who were already more nervous, inched further in that direction.\n\nThe valuation picture rounds out the split personality. Institutional investors have grown more comfortable with current price levels — though it's worth noting that for those who subscribe to efficient-market thinking, the question of overvaluation is essentially moot since the market price already incorporates all available information. Individual investors, by contrast, remain fairly skeptical: 60% still think the market is too expensive. That gap may reflect different analytical frameworks, different information diets, or simply a difference in temperament.",
   "methodology": "These indices come from the Yale/Shiller U.S. Stock Market Confidence Surveys, which have tracked investor sentiment since 1989. Each month, roughly 100 wealthy individual investors and 100 institutional investment managers answer the same standardized questions. The consistency of those questions over 35+ years is what makes the data meaningful — you can actually compare investor psychology across very different market environments.\n\nThe four indices each measure something distinct:\n\n• <strong>1-Year Confidence</strong>: The share who expect prices to be higher in 12 months.\n• <strong>Crash Confidence</strong>: The share who believe a crash in the next 6 months is very unlikely (under 10% probability). A low reading means most people think a crash is plausible.\n• <strong>Buy-on-Dips Confidence</strong>: The share who believe that after a 3% single-day market drop, prices would fully recover within two days.\n• <strong>Valuation Confidence</strong>: The share who do not believe the market is overvalued.\n\nSurveys were conducted semi-annually before 2001 and have been monthly since July 2001. Respondents rotate over time, but consistent characteristics — high income, investment experience — are maintained across the panel."
 }
